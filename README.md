@@ -45,7 +45,7 @@ This project integrates **Google Gemini AI** for resume analysis and includes se
 #### 1. Clone the Repository
 
 ```bash
-git clone repositary url
+git clone https://github.com/sathya2006-web/Resume-Analyser
 ```
 
 #### 2. Open Project in IDE
